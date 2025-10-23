@@ -1,0 +1,29 @@
+{
+    "chart_title": "Calories Burned/Minute for Different Activities",
+    "data_points": [
+        {
+            "label": "Walking",
+            "value": 3.3
+        },
+        {
+            "label": "Weightlifting",
+            "value": 4.2
+        },
+        {
+            "label": "Hiking",
+            "value": 5.7
+        },
+        {
+            "label": "Swimming",
+            "value": 9.3
+        },
+        {
+            "label": "Jump Rope",
+            "value": 11.3
+        },
+        {
+            "label": "Running",
+            "value": 12.5
+        } 
+    ]
+}
